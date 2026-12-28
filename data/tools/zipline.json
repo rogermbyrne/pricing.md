@@ -1,0 +1,67 @@
+{
+  "id": "zipline",
+  "name": "Zipline",
+  "description": "Hosted Linux x86-64 runners for GitHub Actions jobs, from 2 to 64 vCPU, billed by the millisecond",
+  "url": "https://zipline.fast",
+  "pricingUrl": "https://zipline.fast/pricing",
+  "category": "ci-cd",
+  "tags": [
+    "github-actions",
+    "ci-runners",
+    "hosted-runners"
+  ],
+  "lastVerified": "2026-12-27",
+  "freshnessCategory": "volatile",
+  "currency": "USD",
+  "portability": {
+    "switchingCost": "drop-in",
+    "openStandard": "GitHub Actions workflow YAML",
+    "whatYouLose": "Per-run cost view, Docker layer cache, sticky disks, sizes that GitHub-hosted runners don't have (24, 28 and 48 vCPU)"
+  },
+  "tiers": [
+    {
+      "name": "Pay as you go",
+      "slug": "pay-as-you-go",
+      "pricingModel": "usage_based",
+      "basePrice": 0,
+      "billingPeriod": "monthly",
+      "annualDiscount": null,
+      "seatPrice": null,
+      "usageMetrics": [
+        {
+          "name": "runner-time",
+          "unit": "vCPU-minutes",
+          "pricePerUnit": 0.001,
+          "unitQuantity": 1,
+          "includedQuantity": 12000
+        },
+        {
+          "name": "actions-cache",
+          "unit": "GiB-month",
+          "pricePerUnit": 0.03,
+          "unitQuantity": 1,
+          "includedQuantity": 500
+        },
+        {
+          "name": "docker-layer-cache",
+          "unit": "GiB-month",
+          "pricePerUnit": 0.25,
+          "unitQuantity": 1,
+          "includedQuantity": 0
+        },
+        {
+          "name": "sticky-disks",
+          "unit": "GiB-month",
+          "pricePerUnit": 0.25,
+          "unitQuantity": 1,
+          "includedQuantity": 0
+        }
+      ],
+      "features": [],
+      "limits": {
+        "maxVcpuPerJob": 64,
+        "maxJobHours": 6
+      }
+    }
+  ]
+}
